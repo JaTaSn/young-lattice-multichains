@@ -16,7 +16,7 @@ rm -rf "$PKG"; mkdir -p "$PKG/anc"
 cp article/$F.tex article/$F.bbl "$PKG/"
 cp arxiv/anc-README.md "$PKG/anc/README.md"
 cp lean/Challenge.lean lean/comparator.json "$PKG/anc/" 2>/dev/null || echo "make-arxiv: lean/Challenge.lean not found, not added to anc/" >&2
-cp code/*.sage code/independent-check/* runs/*.txt "$PKG/anc/"
+cp code/*.sage code/independent-check/*.py code/independent-check/*.sage runs/*.txt "$PKG/anc/"
 
 fail() { echo "make-arxiv: GUARD FAILED: $*" >&2; exit 1; }
 grep -q 'usepackage\(\[[^]]*\]\)\?{showkeys}' "$PKG/$F.tex" && fail "showkeys is still on"

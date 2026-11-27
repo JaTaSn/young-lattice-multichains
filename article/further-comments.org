@@ -43,9 +43,6 @@ their recursion, with an error term, and for multichains
 of them below \(\lambda\) is \(\Gm_k n^{(m-1)k}(1+O(1/n))\), where \(\Gm_k\) is a weighted sum over
 the standard Young tableaux of the \(m \times k\) rectangle. For \(k=2\) the constant has a closed
 form.
-
-\medskip\noindent
-\emph{Mathematics Subject Classification (2020):} 05A16, 05A17, 05A15.
 #+end_abstract
 
 #+begin_export latex
