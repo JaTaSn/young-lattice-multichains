@@ -1,0 +1,40 @@
+arXiv metadata for the submission (submit/8436770). Paste each field as it stands.
+The package to upload is arxiv/further-comments-arxiv.tar.gz, built by arxiv/make-arxiv.sh.
+
+TITLE
+
+The Growth Constant for Multichains in Young's Lattice: Further Comments on a Paper by Azam and Richmond
+
+AUTHORS
+
+Jan Snellman
+
+ABSTRACT
+
+Azam and Richmond showed that, over the partitions $\lambda$ of $n$ with exactly $k$ parts, the average size of the interval $[\emptyset,\lambda]$ in Young's lattice grows like $G_k n^k$, with $G_k$ a weighted sum over an interval of partitions. We give a short proof that does not use their recursion, with an error term, and for multichains $\lambda \supseteq \mu^1 \supseteq \dots \supseteq \mu^{m-1}$ of any length: the average number of them below $\lambda$ is $G_k^{(m)} n^{(m-1)k}(1+O(1/n))$, where $G_k^{(m)}$ is a weighted sum over the standard Young tableaux of the $m \times k$ rectangle. For $k=2$ the constant has a closed form.
+
+COMMENTS
+
+10 pages, 1 table. Extends the results of arXiv:2107.09149 and arXiv:2401.04030. The numbered results are formalised in Lean 4; formalisation, programs and source at https://github.com/JaTaSn/young-lattice-multichains . Written with substantial assistance from a large language model; see the disclosure section.
+
+PRIMARY CATEGORY
+
+math.CO
+
+MSC CLASS
+
+05A16 (Primary) 05A17, 05A15, 06A07, 68V20 (Secondary)
+
+LICENCE
+
+CC BY 4.0
+
+TEX ENGINE
+
+pdfLaTeX or XeLaTeX (both tested). The bibliography is the included .bbl (biblatex 3.21, bbl format 3.3); no biber run is needed.
+
+NOT YET CHECKED
+
+- arXiv:2107.09149 as the identifier of Azam and Richmond's paper comes from the author's
+  records; open https://arxiv.org/abs/2107.09149 and confirm the title before submitting.
+- arXiv:2401.04030 is the author's earlier note (Electronic Journal of Combinatorics 32(3), P3.49).
