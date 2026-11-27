@@ -98,7 +98,7 @@ Thus \(1 = a_1(T) \le a_2(T) \le \dots \le a_{mk}(T) = k\).
 
 #+NAME: thm-main
 #+begin_theorem
-\leanmark{\leanfull}Let \(k \ge 1\) and \(m \ge 2\) be fixed. As \(n \to \infty\),
+\leanmark{\leanfull}Let \(k \ge 1\) and \(m \ge 2\) be fixed.[fn:: The discs in the margin record which statements have been checked in Lean; see Section [[#sec-marks]].] As \(n \to \infty\),
 \[
 \Am_{k,n} = \Gm_k\, n^{(m-1)k}\,\bigl(1 + O(1/n)\bigr),
 \qquad \Gm_k = \frac{k!\,(k-1)!}{(mk-1)!}\, \Bm_k,
@@ -134,8 +134,23 @@ which is elementary, and
 \(\displaystyle \Gm_2 = \frac{2}{4^m\,(2m-1)!}\binom{2m}{m}\).
 #+end_proposition
 
-Every numbered statement and table below carries one mark in the margin, which says whether it
-has been formalised in Lean 4 with Mathlib. The marks refer to statements; a proof is marked
+#+NAME: tab-G
+#+CAPTION: \leannone{} The growth constants \(\Gm_k\). The column \(m=2\) agrees with Table 1 of Azam and Richmond, which goes to \(k=7\).
+#+ATTR_LATEX: :booktabs t :align cccc
+| \(k\) | \(G^{(2)}_k\)   | \(G^{(3)}_k\)             | \(G^{(4)}_k\)                       |
+|-------+-----------------+---------------------------+-------------------------------------|
+| 1     | \(1\)           | \(1/2\)                   | \(1/6\)                             |
+| 2     | \(1/8\)         | \(1/192\)                 | \(1/9216\)                          |
+| 3     | \(49/6480\)     | \(1579/117573120\)        | \(77423/8380611993600\)             |
+| 4     | \(1597/5806080\) | \(2072569/158921234841600\) | \(65198099/342720635470243430400\) |
+
+** Formal verification
+:PROPERTIES:
+:CUSTOM_ID: sec-marks
+:END:
+
+Every numbered statement and table of this note carries one mark in the margin, which says
+whether it has been formalised in Lean 4 with Mathlib. The marks refer to statements; a proof is marked
 only by its heading, which says so when it is the route that the formalisation took.
 - \leanfull{} Formalised and checked, using no axioms beyond the three standard ones. A mark
   level with a displayed formula, as for \eqref{eq-diff} and \eqref{eq-gf}, refers to that
@@ -151,16 +166,6 @@ only by its heading, which says so when it is the route that the formalisation t
 In the formalisation a multichain is, by definition, a plane partition as in Section
 [[#sec-proof]], and \(c_{k,n}\) is the case \(m=1\) of the same count, which is proved equal to
 the number of partitions of \(n\) with \(k\) parts in the sense of Mathlib.
-
-#+NAME: tab-G
-#+CAPTION: \leannone{} The growth constants \(\Gm_k\). The column \(m=2\) agrees with Table 1 of Azam and Richmond, which goes to \(k=7\).
-#+ATTR_LATEX: :booktabs t :align cccc
-| \(k\) | \(G^{(2)}_k\)   | \(G^{(3)}_k\)             | \(G^{(4)}_k\)                       |
-|-------+-----------------+---------------------------+-------------------------------------|
-| 1     | \(1\)           | \(1/2\)                   | \(1/6\)                             |
-| 2     | \(1/8\)         | \(1/192\)                 | \(1/9216\)                          |
-| 3     | \(49/6480\)     | \(1579/117573120\)        | \(77423/8380611993600\)             |
-| 4     | \(1597/5806080\) | \(2072569/158921234841600\) | \(65198099/342720635470243430400\) |
 
 * Proof of the theorem
 :PROPERTIES:

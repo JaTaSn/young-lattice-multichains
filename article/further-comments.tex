@@ -1,4 +1,4 @@
-% Created 2026-11-27 Fri 09:16
+% Created 2026-11-27 Fri 10:36
 % Intended LaTeX compiler: xelatex
 \documentclass[11pt, a4paper, abstract=yes]{scrartcl}
 
@@ -96,7 +96,7 @@ standard Young tableaux; \(P\)-partitions; asymptotic enumeration; formal proof.
 \noindent\textbf{MSC 2020.} 05A16 (primary); 05A17, 05A15, 06A07, 68V20 (secondary).
 \medskip
 \section{Introduction}
-\label{sec:org52fb185}
+\label{sec:org5857fba}
 
 We write \(\lambda \vdash n\) when \(\lambda\) is a partition of \(n\), \(\ell(\lambda)\) for its
 number of parts, \(\mu \subseteq \lambda\) for containment of diagrams, and \((k^m)\) for the
@@ -137,7 +137,7 @@ a_t(T) = \text{the number of entries of the first row of } T \text{ that are} \l
 Thus \(1 = a_1(T) \le a_2(T) \le \dots \le a_{mk}(T) = k\).
 
 \begin{theorem}
-\leanmark{\leanfull}Let \(k \ge 1\) and \(m \ge 2\) be fixed. As \(n \to \infty\),
+\leanmark{\leanfull}Let \(k \ge 1\) and \(m \ge 2\) be fixed.\footnote{The discs in the margin record which statements have been checked in Lean; see Section \ref{sec-marks}.} As \(n \to \infty\),
 \[
 \Am_{k,n} = \Gm_k\, n^{(m-1)k}\,\bigl(1 + O(1/n)\bigr),
 \qquad \Gm_k = \frac{k!\,(k-1)!}{(mk-1)!}\, \Bm_k,
@@ -174,8 +174,24 @@ which is elementary, and
 \label{prop-two}
 \end{proposition}
 
-Every numbered statement and table below carries one mark in the margin, which says whether it
-has been formalised in Lean 4 with Mathlib. The marks refer to statements; a proof is marked
+\begin{table}[htbp]
+\caption{\label{tab-G}\leannone{} The growth constants \(\Gm_k\). The column \(m=2\) agrees with Table 1 of Azam and Richmond, which goes to \(k=7\).}
+\centering
+\begin{tabular}{cccc}
+\toprule
+\(k\) & \(G^{(2)}_k\) & \(G^{(3)}_k\) & \(G^{(4)}_k\)\\
+\midrule
+1 & \(1\) & \(1/2\) & \(1/6\)\\
+2 & \(1/8\) & \(1/192\) & \(1/9216\)\\
+3 & \(49/6480\) & \(1579/117573120\) & \(77423/8380611993600\)\\
+4 & \(1597/5806080\) & \(2072569/158921234841600\) & \(65198099/342720635470243430400\)\\
+\bottomrule
+\end{tabular}
+\end{table}
+\subsection{Formal verification}
+\label{sec-marks}
+Every numbered statement and table of this note carries one mark in the margin, which says
+whether it has been formalised in Lean 4 with Mathlib. The marks refer to statements; a proof is marked
 only by its heading, which says so when it is the route that the formalisation took.
 \begin{itemize}
 \item \leanfull{} Formalised and checked, using no axioms beyond the three standard ones. A mark
@@ -193,21 +209,6 @@ numerical ratios at the end of the example.
 In the formalisation a multichain is, by definition, a plane partition as in Section
 \ref{sec-proof}, and \(c_{k,n}\) is the case \(m=1\) of the same count, which is proved equal to
 the number of partitions of \(n\) with \(k\) parts in the sense of Mathlib.
-
-\begin{table}[htbp]
-\caption{\label{tab-G}\leannone{} The growth constants \(\Gm_k\). The column \(m=2\) agrees with Table 1 of Azam and Richmond, which goes to \(k=7\).}
-\centering
-\begin{tabular}{cccc}
-\toprule
-\(k\) & \(G^{(2)}_k\) & \(G^{(3)}_k\) & \(G^{(4)}_k\)\\
-\midrule
-1 & \(1\) & \(1/2\) & \(1/6\)\\
-2 & \(1/8\) & \(1/192\) & \(1/9216\)\\
-3 & \(49/6480\) & \(1579/117573120\) & \(77423/8380611993600\)\\
-4 & \(1597/5806080\) & \(2072569/158921234841600\) & \(65198099/342720635470243430400\)\\
-\bottomrule
-\end{tabular}
-\end{table}
 \section{Proof of the theorem}
 \label{sec-proof}
 Let \(P = [m] \times [k]\) be the set of cells \((i,j)\), row \(i\) and column \(j\). A \emph{plane
@@ -462,7 +463,7 @@ with a pole of order \(6 = mk\) at \(x=1\) and of order \(5\) at \(x=-1\). The c
 the ratio \(A^{(3)}_{2,n}/(n^4/192)\) is \(4.262\) at \(n=10\), \(1.193\) at \(n=100\) and
 \(1.018\) at \(n=1000\), consistent with a relative error of order \(1/n\).
 \section{Questions}
-\label{sec:orgde82dbd}
+\label{sec:orgd1c8d44}
 
 Is there a product or determinant formula for \(\Bm_k\) when \(k \ge 3\)? The numbers
 \(B^{(3)}_k\) are \(1\), \(5/16\), \(1579/34992\), \(2072569/573308928\) for \(k = 1,\dots,4\).
@@ -472,11 +473,11 @@ extracted in the same way, from the next coefficient of the expansions of \eqref
 \(2\) and \(3\) all occur among the \(a_t(T)\); for \(k=2\) both series also have a pole at
 \(x=-1\) of order one less than at \(x=1\).
 \section*{Acknowledgements}
-\label{sec:org4f094c0}
+\label{sec:orga0bb610}
 Claude (Anthropic) assisted substantially with this note; what that amounted to is set out in the
 disclosure section below. The computations were done in SageMath \autocite{sagemath}.
 \section*{Disclosure of AI assistance}
-\label{sec:orga900767}
+\label{sec:orgdbde45e}
 This manuscript was produced with substantial assistance from a large language model, Claude
 (Anthropic): Claude Fable 5.2, in November 2026.
 
@@ -500,18 +501,18 @@ code of its own. The column \(m=2\) was compared with Table 1 of \autocite{azam_
 The author has verified the results to the best of his ability, made the final edits, and
 assumes full responsibility for any errors, mistakes or gaps that remain.
 \section*{Code and data availability}
-\label{sec:orgb7fe217}
+\label{sec:org916a847}
 The Lean formalisation, the SageMath programs with their output, and a list of the cited
 statements quoted from their sources are in the repository
 \url{https://github.com/JaTaSn/young-lattice-multichains}. The directory \texttt{lean/} pins the versions of
 Lean and Mathlib; its \texttt{README.md} pairs each formal statement with the result it formalises, and
 \texttt{Challenge.lean} states the main results in a form that can be read without the proofs.
 \section*{Funding}
-\label{sec:orgefc1a5a}
+\label{sec:orgb22ca0c}
 This research received no external funding. It was carried out as part of the author's regular
 duties at Linköping University, within the fraction of that employment allocated to research.
 \section*{Conflicts of interest}
-\label{sec:orgad4089f}
+\label{sec:org789efda}
 The author declares no financial or non-financial conflicts of interest. The nature and extent of
 large-language-model assistance in producing this manuscript is disclosed in full in the section
 above.
