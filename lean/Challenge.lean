@@ -1,5 +1,6 @@
 /-
-Statements of the main results of "Further Comments on a Paper by Azam and Richmond"
+Statements of the main results of "The Growth Constant for Multichains in Young's Lattice:
+Further Comments on a Paper by Azam and Richmond"
 (`../article/further-comments.org`), for the Palomar registry. This file imports Mathlib only.
 The definitions are copied verbatim from `YoungMultichains/`; `Solution.lean` proves that the
 copies equal the originals, and proves the theorems.

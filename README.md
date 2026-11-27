@@ -1,8 +1,8 @@
-# Further Comments on a Paper by Azam and Richmond
+# The Growth Constant for Multichains in Young's Lattice: Further Comments on a Paper by Azam and Richmond
 
 Manuscript, Lean 4 formalisation and programs for the note
 
-> Jan Snellman, *Further Comments on a Paper by Azam and Richmond*, 2026. Submitted to arXiv on 27 November 2026.
+> Jan Snellman, *The Growth Constant for Multichains in Young's Lattice: Further Comments on a Paper by Azam and Richmond*, 2026. Submitted to arXiv on 27 November 2026.
 
 Azam and Richmond showed that, over the partitions λ of n with exactly k parts, the average size
 of the interval [∅, λ] in Young's lattice grows like G_k·n^k. The note replaces intervals by

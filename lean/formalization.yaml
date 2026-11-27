@@ -8,8 +8,8 @@ version: "v0.4"
 project:
   name: "Multichains in Young's lattice below partitions with k parts: the growth constant"
   description: >-
-    A Lean 4 formalization of the results of the note "Further Comments on a Paper by Azam and
-    Richmond". Azam and Richmond proved that, over the partitions lambda of n with exactly k
+    A Lean 4 formalization of the results of the note "The Growth Constant for Multichains in
+    Young's Lattice: Further Comments on a Paper by Azam and Richmond". Azam and Richmond proved that, over the partitions lambda of n with exactly k
     parts, the average size of the interval [0, lambda] in Young's lattice is asymptotic to
     G_k n^k, with G_k an explicit sum over a Catalan family of sequences. The note replaces
     intervals by multichains lambda >= mu^1 >= ... >= mu^(m-1) and proves that the average
@@ -41,7 +41,7 @@ classification:
   msc2020: ["05A16", "05A17", "05A15", "06A07"]
 
 sources:
-  - title: "Further Comments on a Paper by Azam and Richmond"
+  - title: "The Growth Constant for Multichains in Young's Lattice: Further Comments on a Paper by Azam and Richmond"
     authors:
       - "Jan Snellman"
     id: "FILL-IN-AFTER-ARXIV"
