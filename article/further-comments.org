@@ -1,4 +1,4 @@
-#+title: The Growth Constant for Multichains in Young's Lattice: Further Comments on a Paper by Azam and Richmond
+#+title: The Growth Constant for Multichains in Young's Lattice
 #+date: \today
 
 # Source of the manuscript. Build with code/build_article.sh (Emacs Org export, then XeLaTeX and

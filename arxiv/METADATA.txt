@@ -3,7 +3,7 @@ The package to upload is arxiv/further-comments-arxiv.tar.gz, built by arxiv/mak
 
 TITLE
 
-The Growth Constant for Multichains in Young's Lattice: Further Comments on a Paper by Azam and Richmond
+The Growth Constant for Multichains in Young's Lattice
 
 AUTHORS
 
@@ -11,7 +11,7 @@ Jan Snellman
 
 ABSTRACT
 
-Azam and Richmond showed that, over the partitions $\lambda$ of $n$ with exactly $k$ parts, the average size of the interval $[\emptyset,\lambda]$ in Young's lattice grows like $G_k n^k$, with $G_k$ a weighted sum over an interval of partitions. We give a short proof that does not use their recursion, with an error term, and for multichains $\lambda \supseteq \mu^1 \supseteq \dots \supseteq \mu^{m-1}$ of any length: the average number of them below $\lambda$ is $G_k^{(m)} n^{(m-1)k}(1+O(1/n))$, where $G_k^{(m)}$ is a weighted sum over the standard Young tableaux of the $m \times k$ rectangle. For $k=2$ the constant has a closed form.
+Azam and Richmond (arXiv:2107.09149) showed that, over the partitions $\lambda$ of $n$ with exactly $k$ parts, the average size of the interval $[\emptyset,\lambda]$ in Young's lattice grows like $G_k n^k$, with $G_k$ a weighted sum over an interval of partitions. We give a short proof that does not use their recursion, with an error term, and for multichains $\lambda \supseteq \mu^1 \supseteq \dots \supseteq \mu^{m-1}$ of any length: the average number of them below $\lambda$ is $G_k^{(m)} n^{(m-1)k}(1+O(1/n))$, where $G_k^{(m)}$ is a weighted sum over the standard Young tableaux of the $m \times k$ rectangle. For $k=2$ the constant has a closed form.
 
 COMMENTS
 

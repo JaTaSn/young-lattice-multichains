@@ -1,6 +1,6 @@
 # Certificate of existence for the references
 
-**Manuscript:** *The Growth Constant for Multichains in Young's Lattice: Further Comments on a Paper by Azam and Richmond*, Draft 1 (dated 2026-11-26),
+**Manuscript:** *The Growth Constant for Multichains in Young's Lattice*, Draft 1 (dated 2026-11-26),
 source file `article/further-comments.org` (named `further-comments_draft_1.org` when this was written), bibliography `article/further-comments.bib`.
 
 **What this is.** The references of the manuscript were located with the help of a language

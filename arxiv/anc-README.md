@@ -1,6 +1,6 @@
 # Ancillary files
 
-Ancillary files of "The Growth Constant for Multichains in Young's Lattice: Further Comments on a Paper by Azam and Richmond" (Jan Snellman).
+Ancillary files of "The Growth Constant for Multichains in Young's Lattice" (Jan Snellman).
 
 - `Challenge.lean`, `comparator.json`: the main results as Lean 4 statements, readable without
   the proofs. The proofs are in the repository <https://github.com/JaTaSn/young-lattice-multichains>,
