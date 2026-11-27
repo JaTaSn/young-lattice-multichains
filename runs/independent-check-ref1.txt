@@ -1,0 +1,25 @@
+2 1 nSYT 1 B_a 1 B_b 1 equal True G 1
+2 2 nSYT 2 B_a 3/8 B_b 3/8 equal True G 1/8
+2 3 nSYT 5 B_a 49/648 B_b 49/648 equal True G 49/6480
+2 4 nSYT 14 B_a 1597/165888 B_b 1597/165888 equal True G 1597/5806080
+3 1 nSYT 1 B_a 1 B_b 1 equal True G 1/2
+3 2 nSYT 5 B_a 5/16 B_b 5/16 equal True G 1/192
+3 3 nSYT 42 B_a 1579/34992 B_b 1579/34992 equal True G 1579/117573120
+3 4 nSYT 462 B_a 2072569/573308928 B_b 2072569/573308928 equal True G 2072569/158921234841600
+4 1 nSYT 1 B_a 1 B_b 1 equal True G 1/6
+4 2 nSYT 14 B_a 35/128 B_b 35/128 equal True G 1/9216
+4 3 nSYT 462 B_a 77423/2519424 B_b 77423/2519424 equal True G 77423/8380611993600
+4 4 nSYT 24024 B_a 2281933465/1320903770112 B_b 2281933465/1320903770112 equal True G 65198099/342720635470243430400
+closed form k=2:
+2 True True
+3 True True
+4 True True
+5 True True
+6 True True
+7 True True
+8 True True
+9 True True
+10 True True
+G_1: [True, True, True, True, True, True]
+AR G_k k=1..7: [Fraction(1, 1), Fraction(1, 8), Fraction(49, 6480), Fraction(1597, 5806080), Fraction(104797, 15552000000), Fraction(30867157, 258660864000000), Fraction(8883026474947, 5538476941949952000000)]
+mine m=2 k=1..6: [Fraction(1, 1), Fraction(1, 8), Fraction(49, 6480), Fraction(1597, 5806080), Fraction(104797, 15552000000), Fraction(30867157, 258660864000000)]

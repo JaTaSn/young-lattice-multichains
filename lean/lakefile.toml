@@ -1,0 +1,27 @@
+name = "YoungMultichains"
+version = "0.1.0"
+defaultTargets = ["YoungMultichains", "Challenge", "Solution"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.35.0-rc2"
+
+[[lean_lib]]
+name = "YoungMultichains"
+
+# 2026-11-27: proofs that use `native_decide` (they trust the Lean compiler) live in this separate
+# library, which imports the main one and is never imported by it. Not a default target:
+#   ~/.elan/bin/lake build YoungNative
+[[lean_lib]]
+name = "YoungNative"
+
+# 2026-11-27: the statement file and the proof file that the Palomar registry compares
+# (`comparator.json`). `Challenge` imports Mathlib only.
+[[lean_lib]]
+name = "Challenge"
+roots = ["Challenge"]
+
+[[lean_lib]]
+name = "Solution"
+roots = ["Solution"]

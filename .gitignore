@@ -1,0 +1,16 @@
+# LaTeX and biber by-products (the .tex, .bbl and .pdf of the article are kept)
+*.aux
+*.bcf
+*.blg
+*.log
+*.out
+*.run.xml
+*.inprogress.*
+# arXiv package: built by arxiv/make-arxiv.sh
+/arxiv/package/
+/arxiv/*.tar.gz
+# Sage and Python by-products
+*.sage.py
+__pycache__/
+# Lean build directory
+.lake/

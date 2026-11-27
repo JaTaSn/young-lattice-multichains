@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "FurtherComments.theorem_one",
+    "FurtherComments.formula_two_eq_three",
+    "FurtherComments.proposition_two",
+    "FurtherComments.proposition_two_growth",
+    "FurtherComments.proposition_five",
+    "FurtherComments.corollary_six",
+    "FurtherComments.count_one_row"
+  ],
+  "definition_names": [],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"],
+  "enable_nanoda": true
+}

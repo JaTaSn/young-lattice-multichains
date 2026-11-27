@@ -1,0 +1,32 @@
+== (a) the tableaux T of shape (2,2,2): first-row lengths a_t, descents, weight
+T = [[1, 4], [2, 5], [3, 6]]  a = [1, 1, 1, 2, 2, 2]  Des = [3]  x-exponent of numerator = 1  weight = 1/8   T' = [[1, 3], [2, 4]]  s = [1, 1, 2, 2]
+T = [[1, 3], [2, 5], [4, 6]]  a = [1, 1, 2, 2, 2, 2]  Des = [2, 4]  x-exponent of numerator = 3  weight = 1/16   T' = [[1, 3], [2, 4]]  s = [1, 2, 2, 2]
+T = [[1, 2], [3, 5], [4, 6]]  a = [1, 2, 2, 2, 2, 2]  Des = [4]  x-exponent of numerator = 2  weight = 1/32   T' = [[1, 3], [2, 4]]  s = [2, 2, 2, 2]
+T = [[1, 3], [2, 4], [5, 6]]  a = [1, 1, 2, 2, 2, 2]  Des = [2]  x-exponent of numerator = 1  weight = 1/16   T' = [[1, 2], [3, 4]]  s = [1, 2, 2, 2]
+T = [[1, 2], [3, 4], [5, 6]]  a = [1, 2, 2, 2, 2, 2]  Des = []  x-exponent of numerator = 0  weight = 1/32   T' = [[1, 2], [3, 4]]  s = [2, 2, 2, 2]
+sum of weights B = 5/16
+
+== (b) the tableaux T' of shape (2,2): r(T'), admissible s, weights
+T' = [[1, 3], [2, 4]]  r = [1, 1, 2, 2]  s: (1, 1, 2, 2): 1/4; (1, 2, 2, 2): 1/8; (2, 2, 2, 2): 1/16   subtotal 7/16
+T' = [[1, 2], [3, 4]]  r = [1, 2, 2, 2]  s: (1, 2, 2, 2): 1/8; (2, 2, 2, 2): 1/16   subtotal 3/16
+sum = 5/8;  B = sum / k! = 5/16
+G = 1/192
+
+== the generating function sum_n C_{2,n} x^n = Q^(3)_2(x, x, 1, 1)
+reduced: x^2 * (x^6 + 2*x^5 - 2*x^4 - 6*x^3 + x^2 + 8*x + 6)  /  (x + 1)^5 * (x - 1)^6
+tilde (length <= 2): x^4 + 2*x^3 + 4*x^2 + 2*x + 1  /  (x + 1)^5 * (x - 1)^6
+
+== A_{2,n}: exact
+n=2: C = 6, c = 1, A = 6 ~ 6.000, G n^4 = 0.083, ratio = 72.0000
+n=3: C = 14, c = 1, A = 14 ~ 14.000, G n^4 = 0.422, ratio = 33.1852
+n=4: C = 45, c = 2, A = 45/2 ~ 22.500, G n^4 = 1.333, ratio = 16.8750
+n=5: C = 79, c = 2, A = 79/2 ~ 39.500, G n^4 = 3.255, ratio = 12.1344
+n=6: C = 172, c = 3, A = 172/3 ~ 57.333, G n^4 = 6.750, ratio = 8.4938
+n=10: C = 1110, c = 5, A = 222 ~ 222.000, G n^4 = 52.083, ratio = 4.2624
+n=20: C = 18645, c = 10, A = 3729/2 ~ 1864.500, G n^4 = 833.333, ratio = 2.2374
+n=100: C = 31057725, c = 50, A = 1242309/2 ~ 621154.500, G n^4 = 520833.333, ratio = 1.1926
+n=1000: C = 2651365146000, c = 500, A = 5302730292 ~ 5302730292.000, G n^4 = 5208333333.333, ratio = 1.0181
+
+== by hand, n = 4: the triples below each lambda of length 2
+(3, 1) sub-partitions mu: [([], 1), ([1], 2), ([2], 3), ([1, 1], 3), ([3], 4), ([2, 1], 5), ([3, 1], 7)] pairs nu <= mu: 25
+(2, 2) sub-partitions mu: [([], 1), ([1], 2), ([2], 3), ([1, 1], 3), ([2, 1], 5), ([2, 2], 6)] pairs nu <= mu: 20

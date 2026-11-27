@@ -1,0 +1,5 @@
+# Org setup file included by ../further-comments.org.
+:LATEXCLASS:
+#+LATEX_CLASS: koma-article
+#+LATEX_CLASS_OPTIONS: [11pt, a4paper, abstract=yes]
+:END:

@@ -1,0 +1,7 @@
+# Org setup file included by ../further-comments.org.
+#+STARTUP: content noinlineimages num hidedrawers hideblocks
+
+#+PROPERTY: header-args:sage  :session default :exports none :results drawer :noweb yes
+#+PROPERTY: HEADER-ARGS+ :eval never-export
+
+#+OPTIONS: toc:nil H:6 num:6 tags:nil email:nil author:nil date:t

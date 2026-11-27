@@ -1,0 +1,187 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+# formalization.yaml v0.4, for the Palomar registry (palomar-registry.org).
+# Written 2026-11-27. ONE VALUE IS STILL TO BE FILLED IN before submission: the arXiv identifier
+# of the note, marked FILL-IN-AFTER-ARXIV below (it does not exist until the note is on arXiv).
+# Also: review.notes has a sentence for the author to confirm, marked AUTHOR TO CONFIRM.
+version: "v0.4"
+
+project:
+  name: "Multichains in Young's lattice below partitions with k parts: the growth constant"
+  description: >-
+    A Lean 4 formalization of the results of the note "Further Comments on a Paper by Azam and
+    Richmond". Azam and Richmond proved that, over the partitions lambda of n with exactly k
+    parts, the average size of the interval [0, lambda] in Young's lattice is asymptotic to
+    G_k n^k, with G_k an explicit sum over a Catalan family of sequences. The note replaces
+    intervals by multichains lambda >= mu^1 >= ... >= mu^(m-1) and proves that the average
+    number of them is G n^((m-1)k) (1 + O(1/n)), where G = k! (k-1)! / (mk-1)! * B and B is the
+    sum, over the standard Young tableaux T of the rectangle with m rows of length k, of the
+    product over t = 1, ..., mk of 1/a_t(T), a_t(T) being the number of entries of the first row
+    of T that are at most t. The formalization proves this (Theorem 1), the second expression
+    for B as a sum over the tableaux of the rectangle with m-1 rows and over sequences bounded
+    below by a staircase (which for m = 2 is Azam and Richmond's sum), the closed form
+    B = binomial(2m, m) / 4^m for k = 2 (Proposition 2), the counting asymptotics behind the
+    theorem (Proposition 5), and Azam and Richmond's theorem with the error term O(1/n) as the
+    case m = 2 (Corollary 6). On the way it proves Stanley's generating function for plane
+    partitions on a rectangle as a sum over standard Young tableaux, and an elementary
+    two-sided bound for the coefficients of x^e / prod (1 - x^(a_i)). A multichain is
+    represented as a plane partition on the m by k rectangle, its rows being the partitions of
+    the multichain; that identification is by definition and is not formalized. The number of
+    one-row arrays is proved equal to Mathlib's number of partitions of n with k parts.
+  authors:
+    - "Jan Snellman"
+  license: "MIT"
+  responsible_maintainers:
+    - "Jan Snellman"
+
+classification:
+  arxiv: ["math.CO"]
+  # 05A16 asymptotic enumeration; 05A17 partitions of integers; 05A15 exact enumeration,
+  # generating functions; 06A07 combinatorics of partially ordered sets. 68V20 (formalization)
+  # is left out here on purpose: this field classifies the mathematics.
+  msc2020: ["05A16", "05A17", "05A15", "06A07"]
+
+sources:
+  - title: "Further Comments on a Paper by Azam and Richmond"
+    authors:
+      - "Jan Snellman"
+    id: "FILL-IN-AFTER-ARXIV"
+    type: "preprint"
+    location: "Theorem 1, Proposition 2, Proposition 5, Corollary 6"
+    relationship: "formalizes"
+    note: >-
+      The note and this formalization were written together; the source of the note is in
+      article/ of this repository. The second proofs of Proposition 2 and of Lemma 4 printed
+      in the note are the routes this formalization took.
+    license: "CC-BY-4.0"
+    author_endorsement: "participated"
+  - title: "On the generating function for intervals in Young's lattice"
+    authors:
+      - "Faqruddin Ali Azam"
+      - "Edward Richmond"
+    id: "doi:10.37236/11407"
+    type: "article"
+    location: "The Electronic Journal of Combinatorics 30(2) (2023), P2.16; Theorem 3"
+    relationship: "independently-proves"
+    note: >-
+      Corollary 6 (FurtherComments.corollary_six) is Theorem 3 of this article, with an error
+      term O(1/n) that the article does not state, proved by a different method (Stanley's
+      P-partition generating function instead of the article's recursion).
+    author_endorsement: "not-contacted"
+  - title: "Enumerative Combinatorics, Volume 1, second edition"
+    authors:
+      - "Richard P. Stanley"
+    type: "book"
+    location: "Theorem 3.15.5"
+    relationship: "background"
+    note: >-
+      The generating function for P-partitions. Its case for the rectangle is proved here from
+      scratch (YoungMultichains.stanley_rectangle); nothing is assumed from the book.
+    author_endorsement: "n/a"
+
+related_formalizations: []
+
+status:
+  scope: >-
+    All numbered results of the note are proved: Theorem 1 (both parts), Proposition 2,
+    Lemmas 3 and 4, Proposition 5, Corollary 6, formulas (4) and (5). The asymptotic statements
+    are IsBigO statements at infinity and are stated for m+1 rows and k+1 columns, so that
+    there are no side conditions. Not formalized: that a plane partition with m rows is a
+    multichain in Young's lattice (taken as the definition); Remark 7 (partitions with at most
+    k parts); Table 1 of the note apart from its row k = 2. The worked example of the note is
+    checked in a separate library, YoungNative, whose finite enumerations use native_decide;
+    that library is not imported by the main one, and none of the compared theorems depends
+    on it.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+
+automation:
+  methods:
+    - method: "agent"
+      models: ["Claude Fable 5.2"]
+      framework: "Claude Code"
+      tool_setup: >-
+        AI-assisted. For each result a coordinating session wrote the Lean definitions and the
+        statement, tested them by evaluation on small cases, and committed them before any
+        proof existed. A fresh agent then proved each file. The coordinating session checked
+        each result: full rebuild, a scan for sorry, admit, axiom, unsafe and native_decide, a
+        diff of the statements against the committed skeleton, and #print axioms. The
+        handover notes of the agents are in status/.
+      cost:
+        wall_time: "two days, 26 and 27 November 2026"
+        spend_usd: "subscription-based"
+        hardware: "local machine"
+      prompting_notes: "n/a"
+  spend_usd: "subscription-based"
+  notes: >-
+    The author posed the problem and directed the work. The model found the statement of
+    Theorem 1 and the proofs, wrote the note's first draft and wrote the formalization. See
+    the section "Disclosure of AI assistance" of the note.
+
+fidelity:
+  divergences: >-
+    STATEMENTS. (1) A multichain is a plane partition by definition, see scope. (2) The
+    asymptotic statements carry the error term in the form "difference is O of one power
+    less", which is the note's 1 + O(1/n). (3) Indices are shifted (m+1 rows, k+1 parts) to
+    avoid side conditions; entries of tableaux are 0-based. PROOFS. Proposition 2 is proved by
+    a recursion on ballot words, not by the note's first (Dyck path) proof; Lemma 4 by an
+    elementary induction with explicit bounds, not by partial fractions. Both routes are
+    printed in the note as second proofs. The specialization of Stanley's formula to one
+    variable (formula (5)) is done coefficientwise, on series supported on exponents bounded
+    by the first-row weight, which is where the note's remark on the finiteness of the
+    substitution is made precise.
+
+review:
+  status: "author-verified"
+  reviewers:
+    - "Jan Snellman (author)"
+  notes: >-
+    No independent human has reviewed this. [AUTHOR TO CONFIRM OR REWORD BEFORE SUBMISSION:]
+    The author read the note and the statements in Challenge.lean.
+    A separate run of the language model was given the draft of the note and asked to referee
+    it; it recomputed the table and the example with programs of its own
+    (code/independent-check/) and found one wrong sentence, since corrected. That is automated
+    reading, not peer review. The check that matters is Lean's.
+
+alignment:
+  namespace: "FurtherComments"
+  statements:
+    - source: "Theorem 1, first part"
+      lean: "FurtherComments.theorem_one"
+      module: "Solution"
+      status: "proved"
+      note: "The library's YoungMultichains.average_asymp."
+    - source: "Theorem 1, formula (2) = formula (3)"
+      lean: "FurtherComments.formula_two_eq_three"
+      module: "Solution"
+      status: "proved"
+      note: "The library's YoungMultichains.Ba_succ_eq_Bb."
+    - source: "Proposition 2, first formula"
+      lean: "FurtherComments.proposition_two"
+      module: "Solution"
+      status: "proved"
+      note: "The library's YoungMultichains.Ba_two."
+    - source: "Proposition 2, second formula"
+      lean: "FurtherComments.proposition_two_growth"
+      module: "Solution"
+      status: "proved"
+      note: "The library's YoungMultichains.Gconst_two_columns."
+    - source: "Proposition 5"
+      lean: "FurtherComments.proposition_five"
+      module: "Solution"
+      status: "proved"
+      note: "The library's YoungMultichains.ppExact_asymp."
+    - source: "Corollary 6 (Azam and Richmond's Theorem 3, with error term)"
+      lean: "FurtherComments.corollary_six"
+      module: "Solution"
+      status: "proved"
+      note: "The library's YoungMultichains.azam_richmond."
+    - source: "Section 2: c_{k,n} is the number of partitions of n with k parts"
+      lean: "FurtherComments.count_one_row"
+      module: "Solution"
+      status: "proved"
+      note: "The library's YoungMultichains.ppExact_one_eq_card_partition; ties the one-row count to Mathlib's Nat.Partition."
+
+acknowledgements: >-
+  Mathlib and its contributors. The formalization was written by Claude (Anthropic) under the
+  author's direction; the author assumes responsibility for it.

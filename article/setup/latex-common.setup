@@ -1,0 +1,51 @@
+# Org setup file included by ../further-comments.org.
+:LATEXPACKAGES:
+#+LATEX_HEADER: \usepackage{amsthm,amssymb,amsmath}
+#+LATEX_HEADER: \usepackage{hyperref}
+#+LATEX_HEADER: \usepackage{graphicx}
+:END:
+
+:LATEXFONTS:
+#+LATEX_HEADER: \usepackage{iftex}
+#+LATEX_HEADER: \ifPDFTeX
+#+LATEX_HEADER:   \usepackage[T1]{fontenc}\usepackage{lmodern}
+#+LATEX_HEADER: \else
+#+LATEX_HEADER:   \usepackage{fontspec}
+#+LATEX_HEADER:   \IfFontExistsTF{Latin Modern Roman}{\setmainfont{Latin Modern Roman}}{}
+#+LATEX_HEADER:   \IfFontExistsTF{Latin Modern Sans}{\setsansfont{Latin Modern Sans}}{}
+#+LATEX_HEADER:   \IfFontExistsTF{Latin Modern Mono}{\setmonofont{Latin Modern Mono}}{}
+#+LATEX_HEADER: \fi
+:END:
+
+
+:LATEXTHMS:
+#+LATEX_HEADER: \theoremstyle{definition}
+#+LATEX_HEADER: \newtheorem{definition}{Definition}
+#+LATEX_HEADER: \newtheorem{mexample}[definition]{Example}
+#+LATEX_HEADER: \theoremstyle{remark}
+#+LATEX_HEADER: \newtheorem{remark}[definition]{Remark}
+#+LATEX_HEADER: \theoremstyle{plain}
+#+LATEX_HEADER: \newtheorem{lemma}[definition]{Lemma}
+#+LATEX_HEADER: \newtheorem{claim}[definition]{Claim}
+#+LATEX_HEADER: \newtheorem{proposition}[definition]{Proposition}
+#+LATEX_HEADER: \newtheorem{theorem}[definition]{Theorem}
+#+LATEX_HEADER: \newtheorem{corollary}[definition]{Corollary}
+#+LATEX_HEADER: \newtheorem{cor}[definition]{Corollary}
+#+LATEX_HEADER: \newtheorem{conjecture}[definition]{Conjecture}
+#+LATEX_HEADER: \newtheorem{question}[definition]{Question}
+:END:
+
+:LATEXMACROS:
+#+LATEX_HEADER: \newcommand{\set}[1]{\left\{{#1}\right\}}
+#+LATEX_HEADER: \newcommand\setsuchas[2]{\left\{\,{#1}\,\vrule\,{#2}\,\right\}}
+#+LATEX_HEADER: \newcommand{\vek}[1]{\boldsymbol{#1}}
+#+LATEX_HEADER: \newcommand{\NN}{{\mathbb{N}}}
+#+LATEX_HEADER: \newcommand{\NNp}{{\mathbb{N}_+}}
+#+LATEX_HEADER: \newcommand{\ZZ}{{\mathbb{Z}}}
+#+LATEX_HEADER: \newcommand{\CC}{{\mathbb{C}}}
+#+LATEX_HEADER: \newcommand{\RR}{{\mathbb{R}}}
+#+LATEX_HEADER: \newcommand{\QQ}{{\mathbb{Q}}}
+#+LATEX_HEADER: \newcommand{\seqnum}[1]{\href{https://oeis.org/#1}{\textrm \underline{#1}}}
+:END:
+
+#+LATEX_HEADER: \author{Jan Snellman\thanks{Department of Mathematics, Linköping University, 581 83 Linköping, Sweden. \texttt{jan.snellman@liu.se}. ORCID: \href{https://orcid.org/0009-0002-6676-5068}{0009-0002-6676-5068}}}

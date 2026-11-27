@@ -1,0 +1,60 @@
+== m = 2: G_k against Azam-Richmond's Table 1
+[True, True, True, True, True, True, True]
+
+== the three forms of B agree (chains over ideals | Azam-Richmond-type sum over intervals | limit of the rational function)
+m=2 k=1: B = 1;  intervals: True;  limit: True
+m=2 k=2: B = 3/8;  intervals: True;  limit: True
+m=2 k=3: B = 49/648;  intervals: True;  limit: True
+m=2 k=4: B = 1597/165888;  intervals: True;  limit: True
+m=2 k=5: B = 733579/864000000;  intervals: True;  limit: True
+m=2 k=6: B = 30867157/559872000000;  intervals: True;  limit: not run
+m=3 k=1: B = 1;  intervals: True;  limit: True
+m=3 k=2: B = 5/16;  intervals: True;  limit: True
+m=3 k=3: B = 1579/34992;  intervals: True;  limit: True
+m=3 k=4: B = 2072569/573308928;  intervals: True;  limit: True
+m=3 k=5: B = 5018461033849/27993600000000000;  intervals: True;  limit: not run
+m=3 k=6: B = 1450757289737617/244888012800000000000;  intervals: not run;  limit: not run
+m=4 k=1: B = 1;  intervals: True;  limit: True
+m=4 k=2: B = 35/128;  intervals: True;  limit: True
+m=4 k=3: B = 77423/2519424;  intervals: True;  limit: not run
+m=4 k=4: B = 2281933465/1320903770112;  intervals: not run;  limit: not run
+m=4 k=5: B = 11043856049885511253/201553920000000000000000;  intervals: not run;  limit: not run
+m=4 k=6: B = 540824379030937670079637/507799783342080000000000000000;  intervals: not run;  limit: not run
+
+== growth constants G^(m)_k:  A^(m)_{k,n} ~ G * n^((m-1)k)
+m=2 k=1: G = 1  ~ 1.000000e+00
+m=2 k=2: G = 1/8  ~ 1.250000e-01
+m=2 k=3: G = 49/6480  ~ 7.561728e-03
+m=2 k=4: G = 1597/5806080  ~ 2.750565e-04
+m=2 k=5: G = 104797/15552000000  ~ 6.738490e-06
+m=2 k=6: G = 30867157/258660864000000  ~ 1.193345e-07
+m=2 k=7: G = 8883026474947/5538476941949952000000  ~ 1.603875e-09
+m=3 k=1: G = 1/2  ~ 5.000000e-01
+m=3 k=2: G = 1/192  ~ 5.208333e-03
+m=3 k=3: G = 1579/117573120  ~ 1.342994e-05
+m=3 k=4: G = 2072569/158921234841600  ~ 1.304149e-08
+m=3 k=5: G = 5018461033849/847372990464000000000000  ~ 5.922375e-12
+m=3 k=6: G = 1450757289737617/1008143373198753792000000000000  ~ 1.439039e-15
+m=3 k=7: G = 5817943316509215285280997/28344383634373275834163612090368000000000000  ~ 2.052591e-19
+m=4 k=1: G = 1/6  ~ 1.666667e-01
+m=4 k=2: G = 1/9216  ~ 1.085069e-04
+m=4 k=3: G = 77423/8380611993600  ~ 9.238347e-09
+m=4 k=4: G = 65198099/342720635470243430400  ~ 1.902369e-13
+m=4 k=5: G = 11043856049885511253/8513210707011698688000000000000000000  ~ 1.297261e-18
+m=4 k=6: G = 540824379030937670079637/151940376145389082011456503808000000000000000000  ~ 3.559451e-24
+m=4 k=7: G = 281740403992836661706679507055294275281/62711262542792007916493890311116532730578295848960000000000000000000  ~ 4.492660e-30
+
+== m = 3: convergence, exact coefficients of Q^(3)_k(x,..,x,1,1) against G n^(2k)
+k=1 n=100: A/(G n^(2k)) = 1.03020
+k=1 n=1000: A/(G n^(2k)) = 1.00300
+k=1 n=4000: A/(G n^(2k)) = 1.00075
+k=2 n=100: A/(G n^(2k)) = 1.19262
+k=2 n=1000: A/(G n^(2k)) = 1.01812
+k=2 n=4000: A/(G n^(2k)) = 1.00451
+k=3 n=100: A/(G n^(2k)) = 1.58786
+k=3 n=1000: A/(G n^(2k)) = 1.04899
+k=3 n=4000: A/(G n^(2k)) = 1.01206
+
+== k = 2, any m: is B^(m)_2 = binomial(2m, m) / 4^m ?
+[True, True, True, True, True, True, True, True, True, True, True, True]
+== k = 1, any m: G^(m)_1 = 1/(m-1)! ? [True, True, True, True, True, True, True, True]
