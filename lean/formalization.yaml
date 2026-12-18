@@ -1,8 +1,8 @@
 # yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
 # formalization.yaml v0.4, for the Palomar registry (palomar-registry.org).
-# Written 2026-11-27. ONE VALUE IS STILL TO BE FILLED IN before submission: the arXiv identifier
-# of the note, marked FILL-IN-AFTER-ARXIV below (it does not exist until the note is on arXiv).
-# Also: review.notes has a sentence for the author to confirm, marked AUTHOR TO CONFIRM.
+# Written 2026-11-27; the arXiv identifier of the note (2611.37603) filled in 2026-12-18.
+# STILL OPEN before submission: review.notes has a sentence for the author to confirm, marked
+# AUTHOR TO CONFIRM.
 version: "v0.4"
 
 project:
@@ -44,7 +44,7 @@ sources:
   - title: "The Growth Constant for Multichains in Young's Lattice"
     authors:
       - "Jan Snellman"
-    id: "FILL-IN-AFTER-ARXIV"
+    id: "arXiv:2611.37603"
     type: "preprint"
     location: "Theorem 1, Proposition 2, Proposition 5, Corollary 6"
     relationship: "formalizes"
